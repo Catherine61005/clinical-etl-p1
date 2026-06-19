@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.pytest_cache/
+
+*.db
+*.log
+
+quality_report_*.csv
+
+*.pyc
+
