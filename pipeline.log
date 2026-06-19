@@ -1,0 +1,18 @@
+2026-06-19 19:08:42,046 WARNING abha_id missing for patient V002
+2026-06-19 19:08:42,046 WARNING icd10_code missing for patient V002
+2026-06-19 19:08:42,047 WARNING abha_id missing for patient V005
+2026-06-19 19:08:42,047 WARNING doctor_nmc_id missing for patient V006
+2026-06-19 19:08:42,047 WARNING Invalid ABHA format: 12345
+2026-06-19 19:08:42,048 WARNING abha_id missing for patient V011
+2026-06-19 19:08:42,048 WARNING phc_code missing for patient V013
+2026-06-19 19:08:42,048 WARNING icd10_code missing for patient V016
+2026-06-19 19:08:42,048 WARNING icd10_code missing for patient V017
+2026-06-19 19:09:13,287 WARNING abha_id missing for patient V002
+2026-06-19 19:09:13,287 WARNING icd10_code missing for patient V002
+2026-06-19 19:09:13,287 WARNING abha_id missing for patient V005
+2026-06-19 19:09:13,287 WARNING doctor_nmc_id missing for patient V006
+2026-06-19 19:09:13,288 WARNING Invalid ABHA format: 12345
+2026-06-19 19:09:13,288 WARNING abha_id missing for patient V011
+2026-06-19 19:09:13,288 WARNING phc_code missing for patient V013
+2026-06-19 19:09:13,289 WARNING icd10_code missing for patient V016
+2026-06-19 19:09:13,289 WARNING icd10_code missing for patient V017

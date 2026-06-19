@@ -1,0 +1,21 @@
+visit_id,visit_date,phc_code,phc_name,patient_name,abha_id,age,gender,chief_complaint,diagnosis_text,icd10_code,doctor_nmc_id,referral_flag,referral_facility,medicines_prescribed,follow_up_days
+V001,2024-01-15,KA-BLR-PHC-042,Yelahanka PHC,Ravi Kumar,91234567890123,34,M,Fever and chills,Malaria (Plasmodium vivax),B51.9,NMC-2019-04512,N,,Tab Chloroquine 500mg + Primaquine 15mg,14
+V002,2024-01-15,KA-BLR-PHC-042,Yelahanka PHC,Sunita Devi,,28,F,Cough > 2 weeks,Presumptive TB - sputum sent,,NMC-2019-04512,Y,NIMHANS TB Centre,,21
+V003,2024-01-15,KA-BLR-PHC-042,Yelahanka PHC,Mohammed Irfan,91234567890125,45,M,Chest pain,Hypertension - uncontrolled,I10,NMC-2019-04512,N,,Tab Amlodipine 5mg,30
+V004,15-01-2024,KA-BLR-PHC-042,Yelahanka PHC,Kavitha S,91234567890126,999,F,Headache,Migraine without aura,G43.0,NMC-2019-04512,N,,Tab Paracetamol 500mg,7
+V005,2024-01-15,KA-BLR-PHC-042,Yelahanka PHC,Baby Girl Pooja,,0.5,Female,High fever,Febrile seizure,R56.0,NMC-2019-04512,Y,Vani Vilas Hospital,,1
+V006,2024-01-15,KA-BLR-PHC-042,Yelahanka PHC,Nagaraj B,91234567890128,56,M,Burning urination,Urinary Tract Infection,N39.0,,N,,Tab Nitrofurantoin 100mg,7
+V007,2024-01-15,KA-BLR-PHC-042,Yelahanka PHC,Lakshmamma,91234567890129,70,F,Joint pain both knees,Osteoarthritis,M19.91,NMC-2019-04512,N,,Tab Diclofenac 50mg + Pantoprazole,30
+V008,2024-01-16,KA-BLR-PHC-042,Yelahanka PHC,Ravi Kumar,91234567890123,34,M,Follow-up fever,Malaria follow-up,B51.9,NMC-2019-04512,N,,Continue same,7
+V009,2024-01-16,KA-BLR-PHC-042,Yelahanka PHC,Pooja Shetty,91234567890130,22,F,Nausea vomiting,Pregnancy - first trimester,Z34.0,NMC-2019-04512,N,,Folic acid + Iron,30
+V010,2024-01-16,KA-BLR-PHC-042,Yelahanka PHC,Suresh Kumar,12345,50,M,Blurred vision,Type 2 DM - poor control,E11.9,NMC-2019-04512,Y,Bowring Hospital,,14
+V011,2024-01-16,KA-BLR-PHC-042,Yelahanka PHC,Fatima Begum,,35,F,Skin rash all over body,Chickenpox,B01.9,NMC-2019-04512,N,,Calamine lotion + Antihistamine,7
+V012,2024-01-17,KA-BLR-PHC-042,Yelahanka PHC,Harish C,91234567890133,8,M,Loose stools x 3 days,Acute Diarrhoea,A09,NMC-2019-04512,N,,ORS + Zinc,5
+V013,2024-01-17,,Yelahanka PHC,Anitha Rao,91234567890134,29,F,Ante-natal visit,Normal ANC - 28 weeks,Z34.1,NMC-2019-04512,N,,Iron + Calcium + Folic Acid,28
+V014,2024-01-17,KA-BLR-PHC-042,Yelahanka PHC,Venkatesh P,91234567890135,62,MALE,Chest tightness,Bronchial Asthma,J45.9,NMC-2019-04512,N,,Salbutamol inhaler + Budesonide,30
+V015,2024-01-17,KA-BLR-PHC-042,Yelahanka PHC,Baby Boy Rahul,91234567890136,2,M,High fever ear discharge,Acute Otitis Media,H66.0,NMC-2019-04512,N,,Amoxicillin syrup,7
+V016,2024-01-18,KA-BLR-PHC-042,Yelahanka PHC,Manjula K,91234567890137,44,F,Fever rash lymph nodes,Dengue suspected,,NMC-2019-04512,Y,Victoria Hospital,,
+V017,2024-01-18,KA-BLR-PHC-042,Yelahanka PHC,Gopinath R,91234567890138,38,M,Fever body ache,Dengue suspected,,NMC-2019-04512,Y,Victoria Hospital,,
+V018,2024-01-18,KA-BLR-PHC-042,Yelahanka PHC,Shobha D,91234567890139,52,F,Thyroid check,Hypothyroidism,E03.9,NMC-2019-04512,N,,Tab Thyroxine 50mcg,90
+V019,2024-01-18,KA-BLR-PHC-042,Yelahanka PHC,Ramu,91234567890140,40,M,Alcohol related,Alcohol use disorder,F10.2,,N,,Counselling referral,,
+V020,2024-01-18,KA-BLR-PHC-042,Yelahanka PHC,Padmavathi,91234567890141,67,F,Giddiness falls,Anaemia severe,D64.9,NMC-2019-04512,Y,St Martha's Hospital,,7

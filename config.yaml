@@ -1,0 +1,9 @@
+
+validation:
+  systolic_bp: [70,220]
+  diastolic_bp: [40,130]
+  heart_rate: [30,200]
+  temperature_c: [34,42]
+  spo2_pct: [70,100]
+  bmi: [10,70]
+  age: [0,120]
